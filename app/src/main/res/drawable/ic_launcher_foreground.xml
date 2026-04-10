@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="0.6"
+        android:scaleY="0.6">
+        <!-- Plain White Sword -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M53,12 L55,12 L55,60 L62,60 L62,66 L46,66 L46,60 L53,60 L53,12 Z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M42,68 L66,68 L66,74 L42,74 Z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M50,76 L58,76 L58,90 L50,90 Z" />
+    </group>
+</vector>

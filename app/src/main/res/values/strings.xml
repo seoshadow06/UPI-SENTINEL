@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">UPI Sentinel</string>
+
+    <string name="title_payment_check">Payment Safety Check</string>
+    <string name="label_payee">Payee:</string>
+    <string name="label_amount">Amount:</string>
+    <string name="hint_confirm_amount">Enter amount to confirm</string>
+
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_continue">Continue</string>
+
+    <string name="fingerprint_title">Confirm Payment</string>
+    <string name="fingerprint_subtitle">Fingerprint required for security</string>
+
+    <string-array name="languages">
+        <item>English</item>
+        <item>Hindi</item>
+    </string-array>
+
+    <string name="status_active">Status: ACTIVE</string>
+    <string name="status_inactive">Status: INACTIVE</string>
+    <string name="deactivate_panic_mode">Deactivate Panic Mode</string>
+    <string name="activate_panic_mode">Activate Panic Mode</string>
+</resources>
